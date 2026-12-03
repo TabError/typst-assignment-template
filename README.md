@@ -1,3 +1,6 @@
+> NOTE:
+> This project is now maintained at https://gitlab.gwdg.de/ressler/jps-university-assignments
+
 
 # Template for Assignments at the university
 
